@@ -100,7 +100,7 @@ class ArtemisAnalyzer:
         df["vel_smooth"] = df["vel_kms"].rolling(window=5, min_periods=1).mean()
         return df
  
-    # Synthetic fallback
+    # ── Synthetic fallback
  
     def _synthetic_data(self, start, end) -> pd.DataFrame:
         times = pd.date_range(start=start, end=end, periods=500, tz="UTC")
@@ -111,8 +111,8 @@ class ArtemisAnalyzer:
         z = r * np.sin(t) * 0.05
         return self._build_dataframe(times, x, y, z)
  
-    #  Plot 
-    
+    # ── Plot ──────────────────────────────────────────────────────────────────
+ 
     def plot(self, sc_id: str, df: pd.DataFrame) -> None:
         BG   = "#0d0d1a"
         AX   = "#13132b"
