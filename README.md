@@ -28,3 +28,4 @@
    git clone [https://github.com/Dasanovdesign-web/ACE-NASA-Telemetry.git](https://github.com/Dasanovdesign-web/ACE-NASA-Telemetry.git)
    cd ACE-NASA-Telemetry
 
+## Далее проект будет развиватьсяю. Следите за обновлениями
